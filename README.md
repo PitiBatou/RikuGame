@@ -1,6 +1,6 @@
 # RikuGame
 
-RikuGame is a port and soft fork of [TortOS](https://github.com/ericreinsmidt/TortOS)
+RikuGame ("ree-koo-gah-meh", リクガメ, Japanese for "tortoise") is a port and soft fork of [TortOS](https://github.com/ericreinsmidt/TortOS)
 and its components ([diatom](https://github.com/ericreinsmidt/diatom),
 [plastron](https://github.com/ericreinsmidt/plastron)) for the Anbernic RG ARC-S.
 
