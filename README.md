@@ -11,8 +11,8 @@ ROCKNIX are the notable ones, and RikuGame owes a great deal to ROCKNIX in
 particular: its kernel patches, and its work figuring out the hardware's quirks.
 
 RikuGame is a curated, opinionated and user-focused take on retro handheld gaming, tailored to
-its host hardware. Building on TortOS's base, we picked additional parts of the libretro API 
-that best fit that vision, balancing speed, accuracy and our personal take on pleasant visuals.
+its host hardware. We built on TortOS and added some features: more cores, shaders, overlays, rewind. Speed and our
+idea of pleasant visuals are what drove our choices.
 
 
 ## Goals
@@ -120,6 +120,21 @@ A lot of thoughts went into controller support to make it as painless and "conso
   MENU and Left or Right picks the slot.
 - Added a Controllers page, an Info page (core, version, memory, battery) and a
   reorganised in-game menu: Display, Controllers, Info.
+
+### Play Activity and Performance
+
+Over The Hare, and Down To The Wire over USB, get two new tabs beside Files, behind the same PIN:
+
+- **Play Activity:** your play sessions by day, game and system, with time charts. Each game shows
+  its box art, a MobyGames search, and its RetroAchievements set: what you earned and when, with
+  the badges.
+- **Performance:** in game, an overlay shows the frame rate (Off, FPS, Graph or Full), stepped with
+  MENU+Up and MENU+Down. Turn Record on in the in-game Info page, and each session's frame times and
+  readings are saved. The Performance tab lists them with a verdict, charts, and the files to
+  download.
+
+A recording also keeps your button presses, so a session can be replayed on another build to
+compare speed. That's a developer tool.
 
 ### Sound
 
