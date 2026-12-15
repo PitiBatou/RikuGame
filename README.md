@@ -28,7 +28,7 @@ idea of pleasant visuals are what drove our choices.
 ## What RikuGame adds
 
 Everything TortOS does is still here: the snappy and smooth UI, preloading of core for instant launch/resume,
-Muse for music and audiobooks, RetroAchievements, box art, Wifi "Over The Hare" and USB "Down To The Wire" transfer, 
+Muse for music, Lore for audiobooks and read-along books, RetroAchievements, box art, Wifi "Over The Hare" and USB "Down To The Wire" transfer, 
 save states with pictures. What follows is what RikuGame changes or adds on top:
 
 ### Systems
@@ -43,10 +43,10 @@ save states with pictures. What follows is what RikuGame changes or adds on top:
 | 32X | PicoDrive (new)|
 | TurboGrafx-16, TurboGrafx-CD | Beetle SuperGrafx instead of Beetle PCE Fast (patched: sound rate, 6-button pad kept through save states, no crash on a multitap change between games, the disc access mark), additional shelf for TurboGrafx-CD, SuperGrafx games on the TurboGrafx-16 shelf |
 | Neo Geo Pocket, Color | Beetle NeoPop |
-| Saturn | [Yabanjin](https://github.com/PitiBatou/yabanjin) 0.5.3 (new), RikuGame's own core: a hard fork of Yabause by way of Yabadabadoo, with an ARM64 SH-2 recompiler. How it was made: its [design notes](https://pitibatou.github.io/yabanjin/) |
+| Saturn | [Yabanjin](https://github.com/PitiBatou/yabanjin) 0.7.0 (new), RikuGame's own core: a hard fork of Yabause by way of Yabadabadoo, with an ARM64 SH-2 recompiler. How it was made: its [design notes](https://pitibatou.github.io/yabanjin/) |
 | PlayStation | PCSX ReARMed (new; patched: the disc access mark)|
 | Arcade | FinalBurn Neo (new) |
-| ST-V | Yabanjin 0.5.3 (new), the same core as the Saturn's: Sega's arcade Saturn, the 33 sets Mednafen runs |
+| ST-V | Yabanjin 0.7.0 (new), the same core as the Saturn's: Sega's arcade Saturn, the 33 sets Mednafen runs. Each game's settings and high scores are kept |
 
 Arcade games show their real names, through the same map.txt as NextUI
 
@@ -157,7 +157,9 @@ merging play time, favourites and achievements rather than overwriting them.
 - The TortOS menu in groups (Sound, User Interface, Accounts, Library,
   Settings, About) instead of one long list.
 - A system's menu with Sort By, Display, Controllers, Box Art and Rescan.
-- Console Logos card sets (EU, JP and US), from Dan Patrick's logos.
+- Two themes, each in EU, JP and US card sets: Black Belt, from Dan Patrick's logos, and Segata
+  White, after the white Saturn and its pad.
+- Shelf Order: the shelves by release date, A to Z, by maker, most played or recently played.
 
 ### Under the hood
 
